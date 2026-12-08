@@ -23,11 +23,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mongo-hetzner",
     "status": "down",
-    "uptime": "94.89%",
+    "uptime": "94.86%",
     "uptimeDay": "28.31%",
     "uptimeWeek": "14.99%",
     "uptimeMonth": "18.80%",
-    "uptimeYear": "73.97%",
+    "uptimeYear": "73.82%",
     "time": 133,
     "timeDay": 171,
     "timeWeek": 126,
@@ -143,8 +143,9 @@
       "2026-11-28": 1440,
       "2026-12-05": 883,
       "2026-12-04": 1440,
-      "2026-12-07": 233,
-      "2026-12-06": 1440
+      "2026-12-07": 1032,
+      "2026-12-06": 1440,
+      "2026-12-08": 10
     }
   },
   {
@@ -152,11 +153,11 @@
     "url": "$URI_ORACLE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "oracle",
-    "status": "up",
+    "status": "down",
     "uptime": "94.14%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "44.50%",
-    "uptimeMonth": "11.62%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "52.52%",
+    "uptimeMonth": "13.47%",
     "uptimeYear": "70.76%",
     "time": 111,
     "timeDay": 148,
@@ -272,7 +273,8 @@
       "2026-10-14": 1440,
       "2026-10-13": 1440,
       "2026-10-12": 1440,
-      "2026-12-04": 1027
+      "2026-12-04": 1027,
+      "2026-12-08": 0
     }
   }
 ]
