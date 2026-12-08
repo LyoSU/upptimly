@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 252,
-    "timeDay": 213,
-    "timeWeek": 271,
+    "time": 251,
+    "timeDay": 224,
+    "timeWeek": 265,
     "timeMonth": 255,
-    "timeYear": 252,
+    "timeYear": 251,
     "dailyMinutesDown": {}
   },
   {
@@ -23,13 +23,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mongo-hetzner",
     "status": "down",
-    "uptime": "94.86%",
-    "uptimeDay": "28.31%",
+    "uptime": "94.84%",
+    "uptimeDay": "0.00%",
     "uptimeWeek": "14.99%",
     "uptimeMonth": "18.80%",
-    "uptimeYear": "73.82%",
+    "uptimeYear": "73.70%",
     "time": 133,
-    "timeDay": 171,
+    "timeDay": 0,
     "timeWeek": 126,
     "timeMonth": 129,
     "timeYear": 135,
@@ -145,7 +145,7 @@
       "2026-12-04": 1440,
       "2026-12-07": 1032,
       "2026-12-06": 1440,
-      "2026-12-08": 10
+      "2026-12-08": 642
     }
   },
   {
@@ -154,13 +154,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "oracle",
     "status": "down",
-    "uptime": "94.14%",
-    "uptimeDay": "99.98%",
+    "uptime": "94.12%",
+    "uptimeDay": "56.09%",
     "uptimeWeek": "52.52%",
     "uptimeMonth": "13.47%",
-    "uptimeYear": "70.76%",
+    "uptimeYear": "70.64%",
     "time": 111,
-    "timeDay": 148,
+    "timeDay": 0,
     "timeWeek": 118,
     "timeMonth": 118,
     "timeYear": 111,
@@ -274,7 +274,7 @@
       "2026-10-13": 1440,
       "2026-10-12": 1440,
       "2026-12-04": 1027,
-      "2026-12-08": 0
+      "2026-12-08": 632
     }
   }
 ]
